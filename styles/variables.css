@@ -5,6 +5,7 @@
   --title-font-weight: 700;
   --background-color: #fff;
   --accent-color: #000;
+  --content-width: clamp(375px, 260.563px + 30.5164vw, 700px);
 
   --background-gradient:
     repeating-linear-gradient(
